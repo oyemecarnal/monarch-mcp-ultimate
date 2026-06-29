@@ -1,0 +1,24 @@
+{
+  "name": "monarch-mcp-ultimate",
+  "version": "1.0.0",
+  "description": "Best-of-all Monarch Money MCP server with cookie auth, natural language dates, rules CRUD, and intelligence tools",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.1",
+    "@types/node": "^24.5.2",
+    "axios": "^1.12.2",
+    "dotenv": "^17.2.2",
+    "graphql-request": "^7.2.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
